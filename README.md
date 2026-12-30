@@ -1,10 +1,16 @@
 # Hi, I'm Timur Khayretdinov
 
-**Software Engineer | AI Systems | Full-Stack Development | IT Infrastructure**
+**Software & Systems Engineer**
 
 I build end-to-end software systems, combining application development, AI integration, infrastructure engineering, and business process automation.
 
 I have over two years of professional experience working across enterprise software, self-hosted AI infrastructure, system integration, and technical operations.
+
+## Portfolio
+
+- [Engineering portfolio](https://github.com/s777enx/engineering-portfolio) for selected enterprise and independent engineering projects.
+- [Clippy](https://github.com/s777enx/Clippy) for native Windows screen and audio capture in Rust.
+- [YTMediaStudio](https://github.com/s777enx/YTMediaStudio) for desktop process and media tooling in C# and WPF.
 
 ## Engineering Experience
 
@@ -28,9 +34,11 @@ I have over two years of professional experience working across enterprise softw
 
 ## Technology Stack
 
-**Development:** Python, JavaScript, TypeScript, PHP, SQL, HTML, CSS
+**Development:** TypeScript, JavaScript, Python, Rust, C#, PHP, SQL, HTML, CSS
 
-**Backend & Data:** FastAPI, PostgreSQL, pgvector, Redis, REST APIs
+**Backend & Data:** Express, FastAPI, Flask, PostgreSQL, Drizzle ORM, pgvector, Redis, REST APIs
+
+**Frontend & Desktop:** React, Vite, WPF, Win32, WASAPI, Media Foundation
 
 **AI:** LLMs, RAG, AI Agents, vLLM, LangChain, TEI, ONNX
 
