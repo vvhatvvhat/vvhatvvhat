@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Timur Khayretdinov
 
-<!--
-**s777enx/s777enx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | AI Systems | Full-Stack Development | IT Infrastructure**
 
-Here are some ideas to get you started:
+I build end-to-end software systems, combining application development, AI integration, infrastructure engineering, and business process automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have over two years of professional experience working across enterprise software, self-hosted AI infrastructure, system integration, and technical operations.
+
+## Engineering Experience
+
+### Enterprise Software
+- Designed and developed a custom enterprise SaaS ERP platform from scratch.
+- Built asynchronous backend services, REST APIs, webhooks, and third-party integrations.
+- Implemented role-based access control, audit logging, real-time messaging, and offline-first Android functionality.
+- Integrated payment gateways, telephony, accounting systems, and AI services.
+
+### AI Engineering
+- Self-hosted LLM infrastructure and autonomous AI agents.
+- Retrieval-Augmented Generation (RAG) and semantic search.
+- LLM deployment, inference, and orchestration using vLLM, LangChain, TEI, and ONNX.
+- AI-assisted software development, debugging, testing, and automation.
+
+### Infrastructure & Operations
+- Linux and Windows Server administration.
+- Docker, Kubernetes (k3s), Nginx, and Redis.
+- Database replication, load balancing, monitoring, and backup automation.
+- Server deployment, system hardening, and remote desktop infrastructure.
+
+## Technology Stack
+
+**Development:** Python, JavaScript, TypeScript, PHP, SQL, HTML, CSS
+
+**Backend & Data:** FastAPI, PostgreSQL, pgvector, Redis, REST APIs
+
+**AI:** LLMs, RAG, AI Agents, vLLM, LangChain, TEI, ONNX
+
+**Infrastructure:** Linux, Windows Server, Docker, Kubernetes, Nginx, Bash, Git
+
+## Commercial Projects
+
+My largest commercial projects are proprietary systems covered by NDAs. Their source code is not publicly available, but I am happy to discuss my engineering contributions and technical decisions within the limits of my confidentiality obligations.
+
+## Education
+
+Vocational Diploma in Information Systems and Programming (2024)
+
+## Open to Opportunities
+
+- Software Engineering
+- AI Engineering & Automation
+- Backend & Full-Stack Development
+- DevOps & IT Operations
+- Systems Integration
+
+**English:** B2 (Upper-Intermediate)
+
+**Mobility:** Open to international relocation and on-site employment.
+
+**Work authorization:** Visa sponsorship required.
+
+## Contact
+
+- Email: s777enx@gmail.com
+- Telegram: [@thaiops](https://t.me/thaiops)
